@@ -1,0 +1,8 @@
+streamlit>=1.62,<2
+pandas>=2.0
+pymupdf>=1.24
+python-docx>=1.1
+python-dotenv>=1.0
+mcp>=2.3,<3
+# Optional: only needed if you set GEMINI_API_KEY for AI explanations
+# google-genai>=1.0

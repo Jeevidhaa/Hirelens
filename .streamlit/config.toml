@@ -1,0 +1,22 @@
+[server]
+maxUploadSize = 10
+headless = false
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#315B52"
+backgroundColor = "#F5F4EF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#202A27"
+borderColor = "#D3DBD5"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#DCE8E1"
+secondaryBackgroundColor = "#EEF3F0"

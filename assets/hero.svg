@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" role="img" aria-label="A resume is scored against a job and ranked, then an interview is booked">
+  <!-- resume -->
+  <g>
+    <rect x="14" y="34" width="150" height="206" rx="8" fill="#FFFFFF"/>
+    <circle cx="44" cy="68" r="14" fill="#DCE8E1"/>
+    <rect x="68" y="58" width="72" height="8" rx="4" fill="#315B52"/>
+    <rect x="68" y="73" width="48" height="6" rx="3" fill="#B9CCC2"/>
+    <rect x="30" y="102" width="118" height="6" rx="3" fill="#DCE8E1"/>
+    <rect x="30" y="118" width="104" height="6" rx="3" fill="#DCE8E1"/>
+    <rect x="30" y="134" width="112" height="6" rx="3" fill="#DCE8E1"/>
+    <rect x="30" y="158" width="46" height="9" rx="4.5" fill="#D49A48"/>
+    <rect x="30" y="176" width="118" height="6" rx="3" fill="#DCE8E1"/>
+    <rect x="30" y="192" width="90" height="6" rx="3" fill="#DCE8E1"/>
+    <rect x="30" y="208" width="108" height="6" rx="3" fill="#DCE8E1"/>
+  </g>
+  <!-- arrow 1 -->
+  <path d="M174 137 H214" stroke="#DCE8E1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M206 129 L216 137 L206 145" fill="none" stroke="#DCE8E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- ranking -->
+  <g>
+    <rect x="226" y="34" width="170" height="206" rx="8" fill="#FFFFFF"/>
+    <rect x="242" y="52" width="70" height="8" rx="4" fill="#315B52"/>
+    <rect x="242" y="84" width="22" height="22" rx="5" fill="#315B52"/>
+    <rect x="272" y="90" width="108" height="10" rx="5" fill="#315B52"/>
+    <rect x="242" y="118" width="22" height="22" rx="5" fill="#8FB0A2"/>
+    <rect x="272" y="124" width="84" height="10" rx="5" fill="#8FB0A2"/>
+    <rect x="242" y="152" width="22" height="22" rx="5" fill="#B9CCC2"/>
+    <rect x="272" y="158" width="62" height="10" rx="5" fill="#B9CCC2"/>
+    <rect x="242" y="186" width="22" height="22" rx="5" fill="#DCE8E1"/>
+    <rect x="272" y="192" width="40" height="10" rx="5" fill="#DCE8E1"/>
+    <path d="M247 95 L252 100 L259 90" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- arrow 2 -->
+  <path d="M406 137 H446" stroke="#DCE8E1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M438 129 L448 137 L438 145" fill="none" stroke="#DCE8E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- calendar -->
+  <g>
+    <rect x="458" y="66" width="88" height="140" rx="8" fill="#FFFFFF"/>
+    <rect x="458" y="66" width="88" height="26" rx="8" fill="#D49A48"/>
+    <rect x="458" y="80" width="88" height="12" fill="#D49A48"/>
+    <rect x="472" y="108" width="14" height="14" rx="3" fill="#DCE8E1"/>
+    <rect x="494" y="108" width="14" height="14" rx="3" fill="#DCE8E1"/>
+    <rect x="516" y="108" width="14" height="14" rx="3" fill="#DCE8E1"/>
+    <rect x="472" y="132" width="14" height="14" rx="3" fill="#DCE8E1"/>
+    <rect x="494" y="132" width="14" height="14" rx="3" fill="#315B52"/>
+    <rect x="516" y="132" width="14" height="14" rx="3" fill="#DCE8E1"/>
+    <rect x="472" y="156" width="14" height="14" rx="3" fill="#DCE8E1"/>
+    <rect x="494" y="156" width="14" height="14" rx="3" fill="#DCE8E1"/>
+    <rect x="516" y="156" width="14" height="14" rx="3" fill="#DCE8E1"/>
+  </g>
+  <!-- labels -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#DCE8E1" text-anchor="middle">
+    <text x="89" y="268">Resume</text>
+    <text x="311" y="268">Explained ranking</text>
+    <text x="502" y="268">Interview</text>
+  </g>
+</svg>
